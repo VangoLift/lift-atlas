@@ -23,7 +23,8 @@
     "year": 1861,
     "drawing": "assets/patents/otis-1861.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2072
+    "drawingHeight": 2072,
+    "company": null
   },
   {
     "id": "holmes-1871",
@@ -48,7 +49,8 @@
     "year": 1871,
     "drawing": "assets/patents/holmes-1871.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2116
+    "drawingHeight": 2116,
+    "company": null
   },
   {
     "id": "vanduzen-1882",
@@ -73,7 +75,8 @@
     "year": 1882,
     "drawing": "assets/patents/vanduzen-1882.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2209
+    "drawingHeight": 2209,
+    "company": null
   },
   {
     "id": "miles-1887",
@@ -98,7 +101,8 @@
     "year": 1887,
     "drawing": "assets/patents/miles-1887.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2050
+    "drawingHeight": 2050,
+    "company": null
   },
   {
     "id": "ongley-1889",
@@ -123,7 +127,8 @@
     "year": 1889,
     "drawing": "assets/patents/ongley-1889.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2008
+    "drawingHeight": 2008,
+    "company": "Hydraulic Elevator Company, of Illinois"
   },
   {
     "id": "hunt-1896",
@@ -143,7 +148,8 @@
     "year": 1896,
     "drawing": "assets/patents/hunt-1896.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2211
+    "drawingHeight": 2211,
+    "company": "Joel W. Stearns, Denver, Colo."
   },
   {
     "id": "merrill-1897",
@@ -163,7 +169,8 @@
     "year": 1897,
     "drawing": "assets/patents/merrill-1897.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2184
+    "drawingHeight": 2184,
+    "company": null
   },
   {
     "id": "ficheux-pavoz-1983",
@@ -188,7 +195,8 @@
     "year": 1983,
     "drawing": "assets/patents/ficheux-pavoz-1983.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2173
+    "drawingHeight": 2173,
+    "company": "Otis"
   },
   {
     "id": "schindler-destination-1991",
@@ -208,7 +216,8 @@
     "year": 1991,
     "drawing": "assets/patents/schindler-destination-1991.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2150
+    "drawingHeight": 2150,
+    "company": "Schindler"
   },
   {
     "id": "otis-ai-dispatch-1991",
@@ -228,7 +237,8 @@
     "year": 1991,
     "drawing": "assets/patents/otis-ai-dispatch-1991.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2187
+    "drawingHeight": 2187,
+    "company": "Otis"
   },
   {
     "id": "otis-rope-climbing-1999",
@@ -248,7 +258,8 @@
     "year": 1999,
     "drawing": "assets/patents/otis-rope-climbing-1999.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2075
+    "drawingHeight": 2075,
+    "company": "Otis"
   },
   {
     "id": "toshiba-mrl-2007",
@@ -268,7 +279,8 @@
     "year": 2007,
     "drawing": "assets/patents/toshiba-mrl-2007.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2107
+    "drawingHeight": 2107,
+    "company": "Toshiba"
   },
   {
     "id": "otis-brake-monitor-2008",
@@ -288,7 +300,8 @@
     "year": 2008,
     "drawing": "assets/patents/otis-brake-monitor-2008.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 2950
+    "drawingHeight": 2950,
+    "company": "Otis"
   },
   {
     "id": "tk-multicar-2014",
@@ -308,7 +321,8 @@
     "year": 2014,
     "drawing": "assets/patents/tk-multicar-2014.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 1506
+    "drawingHeight": 1506,
+    "company": "TK Elevator"
   },
   {
     "id": "otis-ropeless-2018",
@@ -328,7 +342,8 @@
     "year": 2018,
     "drawing": "assets/patents/otis-ropeless-2018.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 3035
+    "drawingHeight": 3035,
+    "company": "Otis"
   },
   {
     "id": "inventio-predictive-2021",
@@ -348,7 +363,8 @@
     "year": 2021,
     "drawing": "assets/patents/inventio-predictive-2021.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 1722
+    "drawingHeight": 1722,
+    "company": "Schindler"
   },
   {
     "id": "otis-ml-support-2022",
@@ -368,7 +384,8 @@
     "year": 2022,
     "drawing": "assets/patents/otis-ml-support-2022.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 1055
+    "drawingHeight": 1055,
+    "company": "Otis"
   },
   {
     "id": "otis-autonomous-mover-2023",
@@ -388,6 +405,7 @@
     "year": 2023,
     "drawing": "assets/patents/otis-autonomous-mover-2023.webp",
     "drawingWidth": 1400,
-    "drawingHeight": 968
+    "drawingHeight": 968,
+    "company": "Otis"
   }
 ]

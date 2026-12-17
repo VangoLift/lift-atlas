@@ -94,3 +94,14 @@ The data pipeline is offline-only; at runtime the browser reads **three** static
 - Aggregated data and charts produced here: CC BY 4.0 — attribution to *Lift Atlas* appreciated.
 - Patent drawings: public-record images fetched from Google Patents, credited per plate.
 - Site copy and design: © Lift Atlas / VangoLift; not affiliated with any patent office, standards body or elevator manufacturer.
+
+## 8. Static browse pages and sitemap
+
+`scripts/build-pages.mjs` renders 41 static HTML pages from the same snapshot, in addition to the interactive Atlas home page:
+
+- `/decades/` hub and six `/decades/<key>/` pages (totals, yearly averages, theme mix, leading assignees, landmark plates in the decade).
+- `/themes/` hub and five `/themes/<key>/` pages (counts, share, peak year, decade trend, top assignees, landmarks, single-theme SVG chart).
+- `/companies/` hub and profiles for every organisation with at least 100 grants (`/companies/<slug>/`: 8 profiles at this snapshot). Each profile includes its yearly counts, theme mix, decade breakdown, peak year and linked landmark patents. Assignee counting and brand mapping rules are the same as section 3; counts overlap across co-assignees.
+- `/patents/` hub and 18 `/patents/<slug>/` pages (patent drawing, story, why-it-matters, details, source links, theme/decade/company links). These curated pages explicitly state that the 18 plates are not counted in the statistical totals.
+
+Every generated page has one `<h1>`, a unique title and meta description, a self-referencing canonical URL under `https://atlas.vangolift.com`, Open Graph/Twitter metadata, JSON-LD (`BreadcrumbList`, `WebPage`, plus `Article` or `ProfilePage` where applicable) and root-relative internal links. Charts are pre-rendered inline SVG (no client JavaScript is loaded on these pages). `public/sitemap.xml` is rewritten with the home page plus all 41 static routes (42 URLs); `robots.txt` points to it. Tests in `tests/pages.test.mjs` assert metadata uniqueness, canonical URLs, JSON-LD parsing, link resolution, sitemap parity and computed figures on representative pages.

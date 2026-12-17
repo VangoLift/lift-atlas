@@ -10,9 +10,10 @@
     "deploy": "wrangler deploy",
     "data:download": "node scripts/download-data.mjs",
     "data:build": "node scripts/build-data.mjs",
+    "pages:build": "node scripts/build-pages.mjs",
     "assets:fetch": "node scripts/fetch-patents.mjs",
     "og:build": "node scripts/build-og.mjs",
-    "build": "node scripts/build-data.mjs && node scripts/build-og.mjs",
+    "build": "node scripts/build-data.mjs && node scripts/build-pages.mjs && node scripts/build-og.mjs",
     "test": "node --test tests/*.test.mjs",
     "verify": "node scripts/verify.mjs"
   },

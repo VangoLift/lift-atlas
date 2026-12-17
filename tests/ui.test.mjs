@@ -47,7 +47,7 @@ after(async () => {
   server?.kill();
 });
 
-async function openPage({ viewport = { width: 1440, height: 1000 }, contextOptions = {}, url = BASE } = {}) {
+async function openPage({ viewport = { width: 1440, height: 1000 }, contextOptions = {}, url = BASE, waitForApp = true } = {}) {
   const context = await browser.newContext({ viewport, ...contextOptions });
   const page = await context.newPage();
   const errors = [];
@@ -57,7 +57,7 @@ async function openPage({ viewport = { width: 1440, height: 1000 }, contextOptio
   page.on("pageerror", (err) => errors.push(`pageerror: ${err.message}`));
   page.on("requestfailed", (req) => errors.push(`requestfailed: ${req.url()} ${req.failure()?.errorText}`));
   await page.goto(url, { waitUntil: "networkidle" });
-  await page.waitForFunction(() => window.__liftAtlas?.ready === true, { timeout: 10000 });
+  if (waitForApp) await page.waitForFunction(() => window.__liftAtlas?.ready === true, { timeout: 10000 });
   return { context, page, errors };
 }
 
@@ -419,6 +419,80 @@ test("mobile layout has no horizontal overflow, sticky story updates, and modal 
     assert.equal(errors.length, 0, `console/page errors: ${errors.join("; ")}`);
   } finally {
     await context.close();
+  }
+});
+
+test("static browse pages render with the shared design system on desktop and mobile", async () => {
+  const desktopPages = [
+    ["/decades/1990s/", "Elevator patents in the 1990s — Lift Atlas"],
+    ["/themes/control/", "Control & signalling elevator patents, 1976–2024 — Lift Atlas"],
+    ["/companies/otis/", "Otis elevator patents, 1976–2024 — Lift Atlas"],
+    ["/patents/us-31128/", "US 31,128: Improvement in hoisting apparatus — Lift Atlas"],
+  ];
+  for (const [path, expectedTitle] of desktopPages) {
+    const { context, page, errors } = await openPage({ url: `${BASE}${path.replace(/^\//, "")}`, waitForApp: false });
+    try {
+      assert.equal(await page.title(), expectedTitle);
+      assert.equal(await page.locator("h1").count(), 1);
+      assert.equal(await page.locator("h1").isVisible(), true);
+      assert.equal(await page.locator("link[rel=canonical]").getAttribute("href"), `https://atlas.vangolift.com${path}`);
+      assert.equal(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), "rgb(242, 238, 228)");
+      if (path.startsWith("/patents/")) {
+        await page.waitForFunction(() => {
+          const img = document.querySelector(".patent-figure img");
+          return img && img.complete && img.naturalWidth > 0;
+        });
+        assert.ok((await page.locator(".patent-figure img").getAttribute("alt")).length > 30);
+        assert.ok((await page.locator(".patent-figure img").boundingBox()).width > 300);
+      } else {
+        assert.equal(await page.locator("svg.page-chart").count(), 1);
+        assert.ok((await page.locator("svg.page-chart").boundingBox()).width > 500);
+      }
+      assert.match(await page.locator(".breadcrumbs").innerText(), /atlas/i);
+      assert.match(await page.locator("footer .footer-browse").innerText(), /by decade/i);
+      assert.equal(await page.evaluate(() => typeof window.__liftAtlas), "undefined");
+      assert.equal(errors.length, 0, `console/page errors on ${path}: ${errors.join("; ")}`);
+      if (path === "/decades/1990s/") await page.screenshot({ path: join(evidence, "static-desktop-decade.png") });
+      if (path === "/patents/us-31128/") await page.screenshot({ path: join(evidence, "static-desktop-patent.png"), fullPage: false });
+    } finally {
+      await context.close();
+    }
+  }
+
+  // Hubs all return 200 and list their children.
+  const hubContext = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const hubPage = await hubContext.newPage();
+  try {
+    for (const [path, selector, min] of [
+      ["decades/", ".nav-card", 9],
+      ["themes/", ".nav-card", 8],
+      ["companies/", ".nav-card", 11],
+      ["patents/", ".plate-card", 18],
+    ]) {
+      const res = await hubPage.goto(`${BASE}${path}`, { waitUntil: "networkidle" });
+      assert.equal(res.status(), 200);
+      assert.ok((await hubPage.locator(selector).count()) >= min, `${path} should render its cards`);
+    }
+  } finally {
+    await hubContext.close();
+  }
+
+  // Mobile pages: no horizontal page overflow; the chart may scroll inside its framed container.
+  for (const path of ["/decades/1990s/", "/themes/control/", "/companies/otis/", "/patents/us-31128/"]) {
+    const { context, page, errors } = await openPage({ viewport: { width: 390, height: 844 }, url: `${BASE}${path.replace(/^\//, "")}`, waitForApp: false });
+    try {
+      const dims = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
+      assert.equal(dims.sw, dims.cw, `mobile horizontal overflow on ${path}`);
+      if (!path.startsWith("/patents/")) {
+        const chart = await page.locator(".chart-scroll").evaluate((el) => ({ sw: el.scrollWidth, cw: el.clientWidth }));
+        assert.ok(chart.sw >= chart.cw, "chart frame should stay scrollable on small screens");
+      }
+      assert.equal(errors.length, 0, `mobile console/page errors on ${path}: ${errors.join("; ")}`);
+      if (path === "/decades/1990s/") await page.screenshot({ path: join(evidence, "static-mobile-decade.png") });
+      if (path === "/patents/us-31128/") await page.screenshot({ path: join(evidence, "static-mobile-patent.png") });
+    } finally {
+      await context.close();
+    }
   }
 });
 

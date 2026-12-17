@@ -40,6 +40,7 @@ const jsFiles = [
   "public/js/app.js",
   "public/js/charts.js",
   "scripts/build-data.mjs",
+  "scripts/build-pages.mjs",
   "scripts/build-og.mjs",
   "scripts/download-data.mjs",
   "scripts/fetch-patents.mjs",
@@ -52,6 +53,7 @@ for (const f of jsFiles) {
 
 // Rebuild generated artifacts from the cached open-data snapshot.
 run("data build", "node", ["scripts/build-data.mjs"]);
+run("static pages build", "node", ["scripts/build-pages.mjs"]);
 run("OG image build", "node", ["scripts/build-og.mjs"]);
 
 // G2/G3 — data invariants + Playwright UI behavior

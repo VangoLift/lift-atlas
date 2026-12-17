@@ -274,6 +274,9 @@ const rows = [];
 const themeTotals = Object.fromEntries(THEMES.map((t) => [t.key, 0]));
 const allCompanies = new Map();
 const allCountries = new Map();
+const companyThemeCounts = new Map();
+const companyYearCounts = new Map();
+const themeCompanyCounts = new Map(THEMES.map((t) => [t.key, new Map()]));
 for (const [id, cpcEntry] of Object.entries(cpc.patents)) {
   if (!cpcEntry.elevator) continue;
   const patent = patents[id];
@@ -287,8 +290,18 @@ for (const [id, cpcEntry] of Object.entries(cpc.patents)) {
   const country = assigneeRows.find((r) => r.country)?.country || "";
   rows.push({ id, year, theme, companies, country, title: patent.title, date: patent.date });
   themeTotals[theme] += 1;
-  for (const c of companies) allCompanies.set(c, (allCompanies.get(c) || 0) + 1);
   if (country) allCountries.set(country, (allCountries.get(country) || 0) + 1);
+  for (const c of companies) {
+    allCompanies.set(c, (allCompanies.get(c) || 0) + 1);
+    const themeMap = companyThemeCounts.get(c) || new Map();
+    themeMap.set(theme, (themeMap.get(theme) || 0) + 1);
+    companyThemeCounts.set(c, themeMap);
+    const yearMap = companyYearCounts.get(c) || new Map();
+    yearMap.set(year, (yearMap.get(year) || 0) + 1);
+    companyYearCounts.set(c, yearMap);
+    const tc = themeCompanyCounts.get(theme);
+    tc.set(c, (tc.get(c) || 0) + 1);
+  }
 }
 
 rows.sort((a, b) => a.date.localeCompare(b.date) || Number(a.id) - Number(b.id));
@@ -345,6 +358,50 @@ const decades = [...decadeMap.values()]
 const countries = [...allCountries.entries()]
   .map(([code, count]) => ({ code, count, share: Number((count / rows.length).toFixed(4)) }))
   .sort((a, b) => b.count - a.count || a.code.localeCompare(b.code));
+
+export function companySlug(name) {
+  const tokens = name
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .split(/\s+/)
+    .filter((t) => !["company", "llc", "inc", "ltd", "corp", "corporation", "co"].includes(t));
+  return tokens.join("-");
+}
+
+const detailCompanies = companyTotals.filter((c) => c.count >= 100);
+const companyProfiles = Object.fromEntries(
+  detailCompanies.map((c) => {
+    const themeMap = companyThemeCounts.get(c.name) || new Map();
+    const yearMap = companyYearCounts.get(c.name) || new Map();
+    const themes = Object.fromEntries(THEMES.map((t) => [t.key, themeMap.get(t.key) || 0]));
+    const yearCounts = yearSeries.map((y) => ({ year: y.year, count: yearMap.get(y.year) || 0 }));
+    const peak = yearCounts.reduce((best, row) => (row.count > best.count ? row : best), yearCounts[0]);
+    return [
+      c.name,
+      {
+        name: c.name,
+        slug: companySlug(c.name),
+        count: c.count,
+        share: c.share,
+        themes,
+        years: yearCounts,
+        peakYear: peak?.count ? peak.year : null,
+        peakCount: peak?.count || 0,
+      },
+    ];
+  }),
+);
+const themeCompanies = Object.fromEntries(
+  THEMES.map((t) => [
+    t.key,
+    [...themeCompanyCounts.get(t.key).entries()]
+      .map(([name, count]) => ({ name, count }))
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+      .slice(0, 12),
+  ]),
+);
 
 // --- 6. Write outputs ------------------------------------------------------
 const meta = {
@@ -406,6 +463,7 @@ const milestoneRows = milestones
       drawing: asset ? asset.asset : null,
       drawingWidth: asset?.width ?? null,
       drawingHeight: asset?.height ?? null,
+      company: m.assignee && m.assignee !== "—" ? canonicalCompany(m.assignee) : null,
     };
   })
   .sort((a, b) => a.date.localeCompare(b.date));
@@ -444,7 +502,21 @@ writeFileSync(
 );
 writeFileSync(
   join(out, "aggregates.json"),
-  JSON.stringify({ years: yearSeries, decades, companies: { overall: companyTotals, byDecade: Object.fromEntries(decades.map((d) => [d.key, d.topCompanies])) }, countries }, null, 2) + "\n",
+  JSON.stringify(
+    {
+      years: yearSeries,
+      decades,
+      companies: {
+        overall: companyTotals,
+        byDecade: Object.fromEntries(decades.map((d) => [d.key, d.topCompanies])),
+        profiles: companyProfiles,
+      },
+      themeCompanies,
+      countries,
+    },
+    null,
+    2,
+  ) + "\n",
 );
 writeFileSync(join(out, "milestones.json"), JSON.stringify(milestoneRows, null, 2) + "\n");
 
