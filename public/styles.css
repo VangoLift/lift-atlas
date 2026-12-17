@@ -1930,6 +1930,15 @@ ul {
   border-color: var(--ink);
 }
 
+.icon-btn:disabled,
+.icon-btn:disabled:hover {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--rule);
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
 .modal-body {
   flex: 1;
   min-height: 0;
@@ -1964,14 +1973,15 @@ ul {
   flex: 1;
   overflow: auto;
   padding: 22px;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
+  overscroll-behavior: contain;
 }
 
 .drawing-scroll img {
+  display: block;
   width: 100%;
   height: auto;
+  max-width: none; /* the global img rule caps width at 100%; zoom needs to exceed it */
+  margin: 0 auto;
   mix-blend-mode: multiply;
   filter: contrast(1.05) sepia(0.08);
   transition: width 0.2s ease;

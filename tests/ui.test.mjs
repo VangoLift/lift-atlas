@@ -285,12 +285,50 @@ test("landmark filters and plate modal (zoom, next, escape, deep link) work", as
     assert.equal(new URL(page.url()).hash, "#plate-otis-1861");
     assert.match(await page.locator("#modal-links").innerText(), /Open patent record/);
 
-    // Zoom
+    // Zoom — verify the rendered drawing actually resizes, not just the label/style.
+    await page.waitForFunction(() => {
+      const img = document.querySelector("#modal-image");
+      return img && img.complete && img.naturalWidth > 0;
+    });
+    const baseBox = await page.locator("#modal-image").boundingBox();
     await page.locator("#zoom-in").click();
+    await page.waitForTimeout(280);
     assert.equal(await page.locator("#zoom-reset").textContent(), "125%");
     assert.equal(await page.locator("#modal-image").evaluate((img) => img.style.width), "125%");
+    const zoomedBox = await page.locator("#modal-image").boundingBox();
+    assert.ok(zoomedBox.width > baseBox.width * 1.2, `drawing must render larger: ${baseBox.width} -> ${zoomedBox.width}`);
+    const scrollZoomed = await page.locator("#drawing-scroll").evaluate((el) => ({ sw: el.scrollWidth, cw: el.clientWidth }));
+    assert.ok(scrollZoomed.sw > scrollZoomed.cw, "zoomed drawing should be horizontally scrollable");
+
     await page.locator("#zoom-reset").click();
+    await page.waitForTimeout(280);
+    assert.equal(await page.locator("#zoom-reset").textContent(), "100%");
     assert.equal(await page.locator("#modal-image").evaluate((img) => img.style.width), "100%");
+    const resetBox = await page.locator("#modal-image").boundingBox();
+    assert.ok(Math.abs(resetBox.width - baseBox.width) < 3, `reset should restore size: ${baseBox.width} vs ${resetBox.width}`);
+
+    // Zoom out also renders smaller, down to the 50% floor; then zoom-in tops out at 300%.
+    await page.locator("#zoom-out").click();
+    await page.waitForTimeout(280);
+    assert.equal(await page.locator("#zoom-reset").textContent(), "75%");
+    const smallerBox = await page.locator("#modal-image").boundingBox();
+    assert.ok(smallerBox.width < baseBox.width * 0.85, `drawing must render smaller: ${baseBox.width} -> ${smallerBox.width}`);
+    await page.locator("#zoom-out").click();
+    assert.equal(await page.locator("#zoom-out").isDisabled(), true);
+    assert.equal(await page.locator("#zoom-reset").textContent(), "50%");
+    await page.locator("#zoom-reset").click();
+    await page.waitForTimeout(280);
+    for (let i = 0; i < 8; i += 1) await page.locator("#zoom-in").click();
+    assert.equal(await page.locator("#zoom-reset").textContent(), "300%");
+    assert.equal(await page.locator("#zoom-in").isDisabled(), true);
+    await page.waitForFunction(
+      (base) => document.querySelector("#modal-image").getBoundingClientRect().width > base * 2.9,
+      baseBox.width,
+      { timeout: 3000 },
+    );
+    const hugeBox = await page.locator("#modal-image").boundingBox();
+    assert.ok(hugeBox.width > baseBox.width * 2.8, `300% should be ~3x: ${baseBox.width} -> ${hugeBox.width}`);
+    await page.locator("#zoom-reset").click();
 
     // Next / previous update the deep-link hash too (refresh/copy keeps the shown plate).
     await page.locator("#modal-next").click();

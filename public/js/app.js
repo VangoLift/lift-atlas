@@ -1077,11 +1077,15 @@ function plateIdFromHash() {
 }
 
 function setZoom(scale) {
-  zoomScale = Math.min(250, Math.max(100, scale));
+  zoomScale = Math.min(300, Math.max(50, scale));
   const img = $("#modal-image");
   if (img) img.style.width = `${zoomScale}%`;
   const reset = $("#zoom-reset");
   if (reset) reset.textContent = `${zoomScale}%`;
+  const zoomOut = $("#zoom-out");
+  const zoomIn = $("#zoom-in");
+  if (zoomOut) zoomOut.disabled = zoomScale <= 50;
+  if (zoomIn) zoomIn.disabled = zoomScale >= 300;
 }
 
 function stepPlate(delta) {
@@ -1116,10 +1120,9 @@ function openPlateModal(id, opener = null, pushHash = true) {
   const img = $("#modal-image");
   img.src = `./${milestone.drawing}`;
   img.alt = milestone.drawingAlt;
-  img.style.width = "100%";
-  zoomScale = 100;
-  $("#zoom-reset").textContent = "100%";
+  setZoom(100);
   $("#drawing-scroll").scrollTop = 0;
+  $("#drawing-scroll").scrollLeft = 0;
 
   const details = [
     ["Patent number", milestone.number],
