@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lift Atlas — 165 years of elevator invention</title>
+    <meta
+      name="description"
+      content="An open-data portrait of elevator invention: 7,548 US elevator patents granted 1976–2024, five technology themes, and 18 landmark patents from Otis's 1861 safety brake to today's software-defined lifts."
+    />
+    <link rel="canonical" href="https://atlas.vangolift.com/" />
+    <meta name="theme-color" content="#f2eee4" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lift Atlas" />
+    <meta property="og:title" content="Lift Atlas — 165 years of elevator patents" />
+    <meta
+      property="og:description"
+      content="7,548 US elevator patents, five technology themes, and 18 landmark inventions — counted and drawn from open patent data."
+    />
+    <meta property="og:url" content="https://atlas.vangolift.com/" />
+    <meta property="og:image" content="https://atlas.vangolift.com/og/cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lift Atlas — 165 years of elevator patents" />
+    <meta
+      name="twitter:description"
+      content="An open-data portrait of elevator invention, from Otis's 1861 safety brake to machine-learning dispatchers."
+    />
+    <meta name="twitter:image" content="https://atlas.vangolift.com/og/cover.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/fraunces-600.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/ibm-plex-sans-400.woff2" crossorigin />
+    <link rel="stylesheet" href="./assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Lift Atlas: US elevator patents 1976–2024",
+        "description": "Aggregated counts of US granted elevator patents with CPC B66B 1/00–19/00, classified into five themes, with curated landmark patents from 1861 to 2023.",
+        "creator": { "@type": "Organization", "name": "Lift Atlas" },
+        "isAccessibleForFree": true,
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "temporalCoverage": "1976/2024",
+        "spatialCoverage": "US",
+        "isBasedOn": "https://doi.org/10.5281/zenodo.15783125"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Lift Atlas home">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="3" y="3" width="26" height="26" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M16 7v18M11.5 11.5 16 7l4.5 4.5M11.5 20.5 16 25l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="brand-text">Lift <em>Atlas</em></span>
+        </a>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#chapters">Story</a>
+          <a href="#explore">Explorer</a>
+          <a href="#landmarks">Landmarks</a>
+          <a href="#method">Method</a>
+        </nav>
+        <span class="snapshot-pill" title="Latest grant year in the open dataset">
+          <span class="pulse-dot" aria-hidden="true"></span>Data · 2024
+        </span>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ═════════════ HERO ═════════════ -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow reveal-up">An open-data portrait <span class="dot">·</span> Since 1861 · data to 2024</p>
+          <h1 id="hero-title" class="hero-title">
+            165 years of<br />
+            <span class="hero-title-em">elevator</span> patents<span class="accent-dot">.</span>
+          </h1>
+          <p class="hero-lead">
+            From Otis's safety brake to machine-learning dispatchers, we mapped
+            <strong><span data-stat="patents">7,548</span> US elevator patents</strong> granted between 1976 and 2024
+            — and set them beside <strong><span data-stat="landmarks">18</span> landmark inventions</strong> that
+            changed how the world goes up.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#explore">
+              Explore the data
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+            <a class="btn btn-ghost" href="#chapters">Read the story</a>
+          </div>
+          <dl class="hero-stats" aria-label="Dataset at a glance">
+            <div>
+              <dt>US grants counted</dt>
+              <dd><span data-stat="patents">7,548</span></dd>
+            </div>
+            <div>
+              <dt>Landmark patents</dt>
+              <dd><span data-stat="landmarks">18</span></dd>
+            </div>
+            <div>
+              <dt>Technology themes</dt>
+              <dd><span data-stat="themes">5</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-plate" aria-label="Otis 1861 safety brake patent drawing">
+          <div class="plate-shadow" aria-hidden="true"></div>
+          <figure class="plate">
+            <div class="plate-topline">
+              <span class="mono-tag">Plate 01 / 18</span>
+              <span class="mono-tag">U.S. Patent 31,128</span>
+            </div>
+            <div class="plate-image-wrap">
+              <img
+                class="plate-image hero-drawing"
+                src="./assets/patents/otis-1861.webp"
+                width="1400"
+                height="2072"
+                alt="Patent drawing of Elisha Otis's hoisting apparatus, showing the car frame, ratchet racks and pawl safety mechanism."
+                fetchpriority="high"
+              />
+              <span class="plotter-line" aria-hidden="true"></span>
+            </div>
+            <figcaption class="plate-caption">
+              <span class="plate-title">Improvement in hoisting apparatus</span>
+              <span class="plate-meta">E. G. Otis · granted 15 Jan 1861</span>
+            </figcaption>
+            <span class="plate-stamp" aria-hidden="true">SAFETY<br />BRAKE</span>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ═════════════ THEME BAND ═════════════ -->
+      <section class="theme-band" aria-label="Five technology themes">
+        <div class="container theme-band-inner">
+          <p class="band-label">Five themes, one hoistway</p>
+          <ol class="band-themes" id="theme-band">
+            <li><span class="swatch" style="--c: var(--c-control)"></span><span class="band-name">Control &amp; signalling</span><span class="band-count" data-theme-count="control">2,512</span></li>
+            <li><span class="swatch" style="--c: var(--c-safety)"></span><span class="band-name">Safety &amp; braking</span><span class="band-count" data-theme-count="safety">1,484</span></li>
+            <li><span class="swatch" style="--c: var(--c-doors)"></span><span class="band-name">Doors &amp; gates</span><span class="band-count" data-theme-count="doors">709</span></li>
+            <li><span class="swatch" style="--c: var(--c-drive)"></span><span class="band-name">Drive, ropes &amp; hoistway</span><span class="band-count" data-theme-count="drive">2,029</span></li>
+            <li><span class="swatch" style="--c: var(--c-types)"></span><span class="band-name">Lift types &amp; layouts</span><span class="band-count" data-theme-count="types">814</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ═════════════ STORY ═════════════ -->
+      <section class="section story" id="chapters" aria-labelledby="chapters-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">01 <span class="dot">/</span> The story</p>
+            <h2 id="chapters-title">From brake to brain.</h2>
+            <p class="section-lede">
+              Five chapters, one long ascent. The first stops before the statistical record begins; the rest follow the
+              US patent stream from 1976 to 2024.
+            </p>
+          </header>
+
+          <div class="story-layout">
+            <div class="story-steps" id="story-steps">
+              <article class="chapter" data-chapter="0" data-era="1861–1983" data-highlight="">
+                <div class="chapter-head"><span class="chapter-no">01</span><span class="chapter-kicker">Prologue · before the chart</span></div>
+                <h3>The idea that made height safe.</h3>
+                <p>
+                  The open patent tables begin in 1976. The elevator's founding era sits just before them. Seven curated
+                  patents from 1861 to 1897 tell that story: a brake that caught a falling car, electric indicators and
+                  push buttons, and the long work to automate doors and interlocks. In 1983, Otis engineers put a linear
+                  motor into the counterweight — the first landmark inside the data era.
+                </p>
+                <ul class="chapter-facts">
+                  <li><strong>1861</strong><span>Otis safety brake patent</span></li>
+                  <li><strong>1889</strong><span>push-button electric control</span></li>
+                  <li><strong>1983</strong><span>linear-motor counterweight</span></li>
+                </ul>
+                <div class="chapter-links">
+                  <a href="#plate-otis-1861" data-plate-link="otis-1861">Open Plate 01: Otis, 1861</a>
+                  <a href="#landmarks" data-goto-era="early">All early landmarks</a>
+                </div>
+              </article>
+
+              <article class="chapter" data-chapter="1" data-era="1976–1989" data-highlight="all">
+                <div class="chapter-head"><span class="chapter-no">02</span><span class="chapter-kicker">1976–1989 · a steady trickle</span></div>
+                <h3>Roughly one patent a week.</h3>
+                <p>
+                  In the first four grant years covered, the US Patent Office issued an average of 62 elevator patents a
+                  year. Through the 1980s that became 77. Control inventions dominate from the start, and American and
+                  Japanese groups lead the early count: Westinghouse tops the truncated 1970s with 59 patents, while
+                  Mitsubishi Electric leads the 1980s with 183.
+                </p>
+                <ul class="chapter-facts">
+                  <li><strong>62</strong><span>average US grants per year, 1976–1979</span></li>
+                  <li><strong>77</strong><span>average US grants per year, 1980s</span></li>
+                  <li><strong>766</strong><span>grants in the 1980s</span></li>
+                  <li><strong>183</strong><span>Mitsubishi Electric patents in the 1980s</span></li>
+                </ul>
+                <div class="chapter-links">
+                  <a href="#plate-ficheux-pavoz-1983" data-plate-link="ficheux-pavoz-1983">Open Plate 08: linear-motor counterweight</a>
+                </div>
+              </article>
+
+              <article class="chapter" data-chapter="2" data-era="1990–2009" data-highlight="control">
+                <div class="chapter-head"><span class="chapter-no">03</span><span class="chapter-kicker">1990–2009 · control moves in</span></div>
+                <h3>The dispatcher becomes the product.</h3>
+                <p>
+                  Grants climbed to roughly 122 a year in the 1990s — 1.6 times the 1980s average. Otis dominated that
+                  decade with 419 patents; Schindler led the 2000s with 263. Destination-call allocation and AI-style
+                  dispatching arrived, and machine-room-less designs went mainstream. By volume, control and drive
+                  patents now dwarf doors.
+                </p>
+                <ul class="chapter-facts">
+                  <li><strong>122</strong><span>average US grants per year, 1990s</span></li>
+                  <li><strong>419</strong><span>Otis patents in the 1990s</span></li>
+                  <li><strong>418</strong><span>control filings in the 1990s — the decade's biggest theme</span></li>
+                </ul>
+                <div class="chapter-links">
+                  <a href="#plate-schindler-destination-1991" data-plate-link="schindler-destination-1991">Open Plate 09: destination calls, 1991</a>
+                  <a href="#explore" data-explore-preset="1990s,control">Explore the 1990s</a>
+                </div>
+              </article>
+
+              <article class="chapter" data-chapter="3" data-era="2010–2019" data-highlight="safety">
+                <div class="chapter-head"><span class="chapter-no">04</span><span class="chapter-kicker">2010–2019 · more patents, more sensors</span></div>
+                <h3>The most prolific decade yet.</h3>
+                <p>
+                  The 2010s produced 2,335 US grants — 234 a year, more than triple the 1980s average. Safety filings
+                  jumped from 207 in the 2000s to 493 as electronic monitoring spread; Otis (533) and KONE (423) led the
+                  decade. The peak year in the entire series was 2019, with 389 grants.
+                </p>
+                <ul class="chapter-facts">
+                  <li><strong>2,335</strong><span>grants in the 2010s</span></li>
+                  <li><strong>493</strong><span>safety filings, up from 207 in the 2000s</span></li>
+                  <li><strong>389</strong><span>grants in 2019, the series peak</span></li>
+                </ul>
+                <div class="chapter-links">
+                  <a href="#plate-otis-ropeless-2018" data-plate-link="otis-ropeless-2018">Open Plate 15: ropeless high-rise, 2018</a>
+                  <a href="#explore" data-explore-preset="2010s,safety">Explore this era</a>
+                </div>
+              </article>
+
+              <article class="chapter" data-chapter="4" data-era="2020–2024" data-highlight="all">
+                <div class="chapter-head"><span class="chapter-no">05</span><span class="chapter-kicker">2020–2024 · the software-defined lift</span></div>
+                <h3>One in five? Try two in five.</h3>
+                <p>
+                  In just five grant years (2020–2024), the 2020s produced 1,748 elevator patents — about 350 a year.
+                  Otis accounts for 694 of them, nearly two in five. Predictive call production, machine-learning support
+                  for remote monitoring and self-driving car movers show where invention is heading: more sensing, more
+                  software, and another attempt to rethink the rope.
+                </p>
+                <ul class="chapter-facts">
+                  <li><strong>1,748</strong><span>grants in the partial 2020s</span></li>
+                  <li><strong>350</strong><span>average grants per year, 2020–2024</span></li>
+                  <li><strong>694</strong><span>Otis patents since 2020 — 39.7% of the period</span></li>
+                </ul>
+                <div class="chapter-links">
+                  <a href="#plate-inventio-predictive-2021" data-plate-link="inventio-predictive-2021">Open Plate 16: predictive calls, 2021</a>
+                  <a href="#explore" data-explore-preset="2020s">Explore this era</a>
+                </div>
+              </article>
+            </div>
+
+            <aside class="story-visual" aria-label="Chart and notes for the active chapter">
+              <div class="story-frame">
+                <div class="story-visual-head">
+                  <div>
+                    <span class="mono-tag">Lift Atlas</span>
+                    <p class="story-kicker" id="story-kicker">Past the data horizon</p>
+                  </div>
+                  <span class="mono-tag" id="story-era-label">1861–1983</span>
+                </div>
+
+                <div class="story-panel" id="story-panel-prologue">
+                  <div id="prologue-rail" class="prologue-rail"></div>
+                  <p class="story-note">
+                    Seven curated patents predate the statistical series. The first data year is 1976; the 1983 linear-motor
+                    patent is the bridge.
+                  </p>
+                </div>
+
+                <div class="story-panel" id="story-panel-data" hidden>
+                  <div class="story-readout">
+                    <div><span class="readout-label">Average grants / year</span><strong id="story-big-stat">—</strong></div>
+                    <div><span class="readout-label">Chapter total</span><strong id="story-total-stat">—</strong></div>
+                  </div>
+                  <div class="story-chart-wrap">
+                    <svg id="story-chart" role="img" aria-label="Stacked area chart of elevator patents by theme"></svg>
+                    <div class="chart-tooltip" id="story-tooltip" hidden></div>
+                  </div>
+                </div>
+
+                <div class="story-visual-foot">
+                  <div class="story-legend" id="story-legend" aria-label="Theme colours"></div>
+                  <p class="source-line">US granted patents · CPC B66B elevators · grant year</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════════ EXPLORER ═════════════ -->
+      <section class="section explorer-section" id="explore" aria-labelledby="explore-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">02 <span class="dot">/</span> Explorer</p>
+            <h2 id="explore-title">Turn the crank on 7,548 patents.</h2>
+            <p class="section-lede">
+              Filter by decade, isolate a theme, switch between counts and shares. Every view has its own link, and the
+              poster button turns the current view into a shareable image.
+            </p>
+          </header>
+
+          <div class="explorer-card">
+            <div class="explorer-toolbar">
+              <div class="toolbar-group" role="group" aria-label="Decade filter">
+                <span class="toolbar-label">Period</span>
+                <div class="chip-row" id="decade-chips">
+                  <button class="chip is-active" type="button" data-decade="all">All 1976–2024</button>
+                </div>
+              </div>
+              <div class="toolbar-group toolbar-group-inline">
+                <span class="toolbar-label">Show</span>
+                <div class="segmented" role="group" aria-label="Metric">
+                  <button type="button" class="is-active" data-metric="count" aria-pressed="true">Patents</button>
+                  <button type="button" data-metric="share" aria-pressed="false">Share of year</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="explorer-body">
+              <div class="explorer-main">
+                <div class="legend" id="theme-toggles" aria-label="Toggle themes"></div>
+                <div class="explorer-chart-wrap">
+                  <svg id="explore-chart" tabindex="0" role="img" aria-label="Stacked area chart of US elevator patents by theme. Use left and right arrow keys to inspect years."></svg>
+                  <div class="chart-tooltip" id="explore-tooltip" hidden></div>
+                </div>
+                <p class="chart-footnote">
+                  Stacked by primary CPC theme · grant year · hover or use arrow keys to inspect a year. “Share of year” is
+                  each theme's share of all US elevator grants that year; hiding themes leaves a gap at the top.
+                  <span class="muted">* 1970s covers 1976–1979; 2020s covers 2020–2024.</span>
+                </p>
+                <div class="chart-actions">
+                  <button class="btn btn-small btn-outline" id="copy-view" type="button">
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 10V3.5h6.5V10M3.5 6H5v6.5h6.5V11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    <span>Copy view link</span>
+                  </button>
+                  <button class="btn btn-small btn-outline" id="export-poster" type="button">
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L5 7m3 3 3-3M2.5 12.5h11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    <span>Export poster</span>
+                  </button>
+                  <a class="btn btn-small btn-quiet" href="./data/lift-patents-annual.csv" download>Download CSV</a>
+                </div>
+                <details class="data-table" id="data-table-details">
+                  <summary>View this dataset as a table</summary>
+                  <div class="table-scroll" id="data-table-wrap"></div>
+                </details>
+              </div>
+
+              <aside class="explorer-side" aria-live="polite">
+                <p class="mono-tag">Selected view</p>
+                <h3 id="side-title">All years, 1976–2024</h3>
+                <div class="side-stats">
+                  <div><span class="readout-label">Patents in view</span><strong id="side-total">7,548</strong></div>
+                  <div><span class="readout-label">Average / year</span><strong id="side-avg">154</strong></div>
+                </div>
+                <p class="side-insight" id="side-insight">—</p>
+                <div class="side-leaders">
+                  <div class="side-leaders-head">
+                    <span class="readout-label" id="side-leaders-label">Top assignees overall</span>
+                    <span class="readout-label">Patents</span>
+                  </div>
+                  <ol class="leader-list" id="side-leaders"></ol>
+                </div>
+                <p class="side-note">Selected major groups are normalised; other organisations appear as named in the source. One patent can count for more than one assignee.</p>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═════════════ LANDMARKS ═════════════ -->
+      <section class="section landmarks-section" id="landmarks" aria-labelledby="landmarks-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">03 <span class="dot">/</span> Landmark patents</p>
+            <h2 id="landmarks-title">Eighteen plates from the archive.</h2>
+            <p class="section-lede">
+              Real drawings, real patent numbers. Seven curated inventions from the mechanical century, and eleven selected
+              from the data era — each one a small hinge in the history of going up.
+            </p>
+          </header>
+
+          <div class="landmark-filters">
+            <div class="chip-row" id="landmark-theme-chips" role="group" aria-label="Filter landmarks by theme"></div>
+            <div class="chip-row" id="landmark-era-chips" role="group" aria-label="Filter landmarks by era">
+              <button class="chip is-active" type="button" data-era="all" aria-pressed="true">All eras</button>
+              <button class="chip" type="button" data-era="early" aria-pressed="false">Before 1976</button>
+              <button class="chip" type="button" data-era="data" aria-pressed="false">1976–2024</button>
+            </div>
+          </div>
+          <p class="result-count" id="landmark-count" aria-live="polite">—</p>
+
+          <div class="plate-grid" id="plate-grid"></div>
+        </div>
+      </section>
+
+      <!-- ═════════════ METHOD ═════════════ -->
+      <section class="section method-section" id="method" aria-labelledby="method-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">04 <span class="dot">/</span> Method &amp; data</p>
+            <h2 id="method-title">Show the working.</h2>
+            <p class="section-lede">
+              This is an independent, public-data project. Here is exactly what is counted, where it comes from, and what
+              it cannot tell you.
+            </p>
+          </header>
+
+          <div class="method-grid">
+            <article class="method-card">
+              <span class="method-no">01</span>
+              <h3>What's counted</h3>
+              <p>
+                US patent grants whose current CPC classification includes an elevator subgroup in B66B 1/00–19/00.
+                Escalator and moving-walkway groups (B66B 21/00–31/00) are excluded. A grant is counted once, in the
+                theme of its first-listed elevator CPC subgroup.
+              </p>
+              <p class="method-fact"><strong data-stat="patents">7,548</strong> grants in the series, <span data-stat="first-year">1976</span>–<span data-stat="last-year">2024</span>.</p>
+            </article>
+            <article class="method-card">
+              <span class="method-no">02</span>
+              <h3>Where it comes from</h3>
+              <p>
+                The USPTO PatentsView final metadata release, snapshot date <strong>31 December 2024</strong>, distributed
+                through Zenodo. The tables are filtered offline with the scripts in this repository; the site reads only
+                small pre-built JSON files and makes no external requests at runtime.
+              </p>
+              <p class="method-fact">
+                Source: <a href="https://doi.org/10.5281/zenodo.15783125" target="_blank" rel="noopener">doi:10.5281/zenodo.15783125</a>
+              </p>
+            </article>
+            <article class="method-card">
+              <span class="method-no">03</span>
+              <h3>Five themes in one hoistway</h3>
+              <p>
+                Themes come from the official CPC definitions: control and signalling; safety and braking; doors and
+                gates; drive, ropes and hoistway; lift types and layouts. When a patent carries several groups, its
+                primary theme is the first-listed elevator group so the stacked totals add up cleanly.
+              </p>
+              <p class="method-fact"><strong data-stat="themes">5</strong> themes · <span data-stat="organizations">811</span> named organisations · <span data-stat="countries">38</span> assignee countries.</p>
+            </article>
+            <article class="method-card">
+              <span class="method-no">04</span>
+              <h3>What it can't tell you</h3>
+              <ul class="limits-list">
+                <li>It is <strong>US grants only</strong>. European, Chinese, Japanese, Korean and other filings are not in the series.</li>
+                <li>The statistical series starts in <strong>1976</strong>; earlier landmarks are curated, not counted.</li>
+                <li>CPC classes are assigned after grant and a patent can span themes. Recent grant years miss applications still pending.</li>
+                <li>Assignee counts are not an innovation ranking. They mix company size, filing strategy and subsidiary structure.</li>
+                <li>Not legal advice. Patent records describe inventions; they do not establish current legal status or validity.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="download-panel">
+            <div>
+              <p class="mono-tag">Open downloads</p>
+              <h3>Take the numbers with you.</h3>
+              <p class="download-copy">
+                The annual aggregates are released under CC BY 4.0; attribution to Lift Atlas is appreciated.
+                Landmark drawings are public-record patent sheets via Google Patents.
+              </p>
+            </div>
+            <div class="download-actions">
+              <a class="btn btn-primary" href="./data/lift-patents-annual.csv" download>Annual CSV <span class="btn-note">1976–2024</span></a>
+              <a class="btn btn-outline" href="./data/aggregates.json" download>Aggregates JSON</a>
+              <a class="btn btn-outline" href="./data/milestones.json" download>Landmarks JSON</a>
+              <a class="btn btn-outline" href="./data/methodology.md" download>Methodology (MD)</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="3" y="3" width="26" height="26" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M16 7v18M11.5 11.5 16 7l4.5 4.5M11.5 20.5 16 25l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div>
+            <p class="footer-title">Lift Atlas</p>
+            <p class="footer-sub">An independent data project by <a href="https://vangolift.com/" target="_blank" rel="noopener">VangoLift</a>.</p>
+          </div>
+        </div>
+        <p class="footer-fine">
+          Built from public patent records. Not affiliated with any patent office, standards body or elevator manufacturer.
+          Data snapshot 31 Dec 2024 · aggregates CC BY 4.0 · patent drawings public domain / public record.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ═════════════ PLATE MODAL ═════════════ -->
+    <dialog class="plate-modal" id="plate-modal" aria-labelledby="modal-title">
+      <div class="modal-inner">
+        <div class="modal-bar">
+          <span class="mono-tag" id="modal-plate-no">Plate</span>
+          <div class="modal-controls">
+            <button type="button" class="icon-btn" id="modal-prev" aria-label="Previous plate">←</button>
+            <button type="button" class="icon-btn" id="modal-next" aria-label="Next plate">→</button>
+            <button type="button" class="icon-btn" id="modal-close" aria-label="Close plate">✕</button>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-drawing">
+            <div class="zoom-controls" role="group" aria-label="Drawing zoom">
+              <button type="button" class="icon-btn" id="zoom-out" aria-label="Zoom out">−</button>
+              <button type="button" class="icon-btn" id="zoom-reset" aria-label="Reset zoom">1:1</button>
+              <button type="button" class="icon-btn" id="zoom-in" aria-label="Zoom in">+</button>
+            </div>
+            <div class="drawing-scroll" id="drawing-scroll">
+              <img id="modal-image" src="" alt="" />
+            </div>
+          </div>
+          <div class="modal-copy">
+            <span class="theme-tag" id="modal-theme">—</span>
+            <h2 id="modal-title">—</h2>
+            <p class="modal-meta" id="modal-meta">—</p>
+            <p class="modal-story" id="modal-story">—</p>
+            <div class="modal-why">
+              <span class="readout-label">Why it matters</span>
+              <p id="modal-why">—</p>
+            </div>
+            <dl class="modal-details" id="modal-details"></dl>
+            <div class="modal-links" id="modal-links"></div>
+            <p class="modal-credit" id="modal-credit">—</p>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <noscript>
+      <div class="noscript-note">The Lift Atlas explorer and plate gallery need JavaScript. The raw data downloads remain available below.</div>
+    </noscript>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,164 @@
+{
+  "otis-1861": {
+    "patentId": "US31128A",
+    "pageTitle": "Improvement in hoisting apparatus",
+    "pageDate": "1861-01-15",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/35/99/49/f7f8b5f4831819/US31128-drawings-page-1.png",
+    "asset": "assets/patents/otis-1861.webp",
+    "width": 1400,
+    "height": 2072
+  },
+  "holmes-1871": {
+    "patentId": "US121620A",
+    "pageTitle": "Improvement in electric indicators for elevators",
+    "pageDate": "1871-12-05",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/05/64/f0/eb8528ae90feee/US121620-drawings-page-1.png",
+    "asset": "assets/patents/holmes-1871.webp",
+    "width": 1400,
+    "height": 2116
+  },
+  "vanduzen-1882": {
+    "patentId": "US258827A",
+    "pageTitle": "Automatic gate for elevators",
+    "pageDate": "1882-05-30",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/71/99/ce/fa88c8ddfb34e3/US258827-drawings-page-1.png",
+    "asset": "assets/patents/vanduzen-1882.webp",
+    "width": 1400,
+    "height": 2209
+  },
+  "miles-1887": {
+    "patentId": "US371207A",
+    "pageTitle": "Elevator",
+    "pageDate": "1887-10-11",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/7f/02/3b/ada2473afd1c73/US371207-drawings-page-1.png",
+    "asset": "assets/patents/miles-1887.webp",
+    "width": 1400,
+    "height": 2050
+  },
+  "ongley-1889": {
+    "patentId": "US410184A",
+    "pageTitle": "Electrically-controlled elevator",
+    "pageDate": "1889-09-03",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/87/9a/a5/732319ef4fc8ef/US410184-drawings-page-1.png",
+    "asset": "assets/patents/ongley-1889.webp",
+    "width": 1400,
+    "height": 2008
+  },
+  "hunt-1896": {
+    "patentId": "US564884A",
+    "pageTitle": "Albert cameron hunt",
+    "pageDate": "1896-07-28",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/2f/0c/e8/13477ee2cf1f9a/US564884-drawings-page-1.png",
+    "asset": "assets/patents/hunt-1896.webp",
+    "width": 1400,
+    "height": 2211
+  },
+  "merrill-1897": {
+    "patentId": "US595326A",
+    "pageTitle": "Automatic control device for elevators",
+    "pageDate": "1897-12-14",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/12/da/12/4ecf93cf74b34b/US595326-drawings-page-1.png",
+    "asset": "assets/patents/merrill-1897.webp",
+    "width": 1400,
+    "height": 2184
+  },
+  "ficheux-pavoz-1983": {
+    "patentId": "US4402386A",
+    "pageTitle": "Self-powered elevator using a linear electric motor as counterweight",
+    "pageDate": "1983-09-06",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/60/fd/ab/13f369c05c31ea/US4402386-drawings-page-2.png",
+    "asset": "assets/patents/ficheux-pavoz-1983.webp",
+    "width": 1400,
+    "height": 2173
+  },
+  "schindler-destination-1991": {
+    "patentId": "US4991694A",
+    "pageTitle": "Group control for elevators with immediate allocation of destination calls",
+    "pageDate": "1991-02-12",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/18/d8/82/ad628721f03744/US4991694-drawings-page-2.png",
+    "asset": "assets/patents/schindler-destination-1991.webp",
+    "width": 1400,
+    "height": 2150
+  },
+  "otis-ai-dispatch-1991": {
+    "patentId": "US5024295A",
+    "pageTitle": "Relative system response elevator dispatcher system using artificial intelligence to vary bonuses and penalties",
+    "pageDate": "1991-06-18",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/c1/a1/b0/211ac5b183a4c6/US5024295-drawings-page-2.png",
+    "asset": "assets/patents/otis-ai-dispatch-1991.webp",
+    "width": 1400,
+    "height": 2187
+  },
+  "otis-rope-climbing-1999": {
+    "patentId": "US5931265A",
+    "pageTitle": "Rope climbing elevator",
+    "pageDate": "1999-08-03",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/a7/05/bd/c183f1060f619e/US5931265-drawings-page-2.png",
+    "asset": "assets/patents/otis-rope-climbing-1999.webp",
+    "width": 1400,
+    "height": 2075
+  },
+  "toshiba-mrl-2007": {
+    "patentId": "US7293631B2",
+    "pageTitle": "Machine room-less elevator",
+    "pageDate": "2007-11-13",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/f7/32/1d/87af8b4cc77792/US07293631-20071113-D00000.png",
+    "asset": "assets/patents/toshiba-mrl-2007.webp",
+    "width": 1400,
+    "height": 2107
+  },
+  "otis-brake-monitor-2008": {
+    "patentId": "US7350883B2",
+    "pageTitle": "Detecting elevator brake and other dragging by monitoring motor current",
+    "pageDate": "2008-04-01",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/b2/30/92/7f28be2fb215dc/US07350883-20080401-D00000.png",
+    "asset": "assets/patents/otis-brake-monitor-2008.webp",
+    "width": 1400,
+    "height": 2950
+  },
+  "tk-multicar-2014": {
+    "patentId": "US8733507B2",
+    "pageTitle": "Multicar zoned elevator system",
+    "pageDate": "2014-05-27",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/f7/8c/1e/64a96fc794fb0c/US08733507-20140527-D00000.png",
+    "asset": "assets/patents/tk-multicar-2014.webp",
+    "width": 1400,
+    "height": 1506
+  },
+  "otis-ropeless-2018": {
+    "patentId": "US9884744B2",
+    "pageTitle": "Ropeless high-rise elevator installation approach",
+    "pageDate": "2018-02-06",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/ca/e3/e5/bfd54937b9d261/US09884744-20180206-D00000.png",
+    "asset": "assets/patents/otis-ropeless-2018.webp",
+    "width": 1400,
+    "height": 3035
+  },
+  "inventio-predictive-2021": {
+    "patentId": "US10934132B2",
+    "pageTitle": "Lift system with predictive call production",
+    "pageDate": "2021-03-02",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/e0/59/b0/fa767db21aea4b/US10934132-20210302-D00000.png",
+    "asset": "assets/patents/inventio-predictive-2021.webp",
+    "width": 1400,
+    "height": 1722
+  },
+  "otis-ml-support-2022": {
+    "patentId": "US11472663B2",
+    "pageTitle": "Automatic software upgrade assistant for remote elevator monitoring experts using machine learning",
+    "pageDate": "2022-10-18",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/50/51/57/7907aaf14f4070/US11472663-20221018-D00000.png",
+    "asset": "assets/patents/otis-ml-support-2022.webp",
+    "width": 1400,
+    "height": 1055
+  },
+  "otis-autonomous-mover-2023": {
+    "patentId": "US11584621B2",
+    "pageTitle": "Autonomous elevator car movers and traction surfaces therefor, configured with traction increasing and guidance enhancing implements",
+    "pageDate": "2023-02-21",
+    "drawingUrl": "https://patentimages.storage.googleapis.com/6c/b1/b1/d413bdac2f8e80/US11584621-20230221-D00000.png",
+    "asset": "assets/patents/otis-autonomous-mover-2023.webp",
+    "width": 1400,
+    "height": 968
+  }
+}

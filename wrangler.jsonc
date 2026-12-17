@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "lift-atlas",
+  "compatibility_date": "2026-12-18",
+  "routes": [
+    {
+      "pattern": "atlas.vangolift.com",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.artifacts/
+.opencode/
+.cache/
+.wrangler/
+.artifacts/
+.DS_Store
+*.log

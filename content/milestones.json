@@ -1,0 +1,321 @@
+[
+  {
+    "id": "otis-1861",
+    "patentId": "US31128A",
+    "number": "US 31,128",
+    "date": "1861-01-15",
+    "title": "Improvement in hoisting apparatus",
+    "inventor": "Elisha G. Otis",
+    "assignee": "—",
+    "theme": "safety",
+    "chapter": 1,
+    "featured": true,
+    "story": "Ratchet racks and spring-loaded pawls catch the car if the hoisting rope gives way. Otis had demonstrated the idea at the Crystal Palace in 1854; the patent arrived in January 1861, three months before he died.",
+    "why": "A lift is only useful if people will step into it. The safety brake turned the hoist into passenger transport and made tall buildings imaginable.",
+    "sourceUrl": "https://patents.google.com/patent/US31128A/en",
+    "drawingAlt": "Patent drawing of Otis's hoisting apparatus, showing the car frame, ratchet racks and pawl mechanism.",
+    "extraSources": [
+      {
+        "label": "National Inventors Hall of Fame — Elisha Otis",
+        "url": "https://www.invent.org/inductees/elisha-graves-otis"
+      }
+    ]
+  },
+  {
+    "id": "holmes-1871",
+    "patentId": "US121620A",
+    "number": "US 121,620",
+    "date": "1871-12-05",
+    "title": "Improvement in electric indicators for elevators",
+    "inventor": "Edwin Holmes",
+    "assignee": "—",
+    "theme": "control",
+    "chapter": 1,
+    "story": "Long before electronic controllers, Holmes wired the lift: an electric indicator carried car position and signals between the cage and the floors.",
+    "why": "The elevator's first electrical layer was communication, not propulsion. Signals made coordinated, automatic operation conceivable.",
+    "sourceUrl": "https://patents.google.com/patent/US121620A/en",
+    "drawingAlt": "Patent drawing of an electric indicator system for elevators.",
+    "extraSources": [
+      {
+        "label": "Elevator World — The American VT Industry in the 1880s",
+        "url": "https://elevatorworld.com/article/conclusion-of-the-american-vt-industry-in-the-1880s"
+      }
+    ]
+  },
+  {
+    "id": "vanduzen-1882",
+    "patentId": "US258827A",
+    "number": "US 258,827",
+    "date": "1882-05-30",
+    "title": "Automatic gate for elevators",
+    "inventor": "Benjamin O. Vanduzen",
+    "assignee": "—",
+    "theme": "doors",
+    "chapter": 1,
+    "story": "A gate that moves with the car, removing the need for an attendant to swing each landing gate by hand. Early door automation was mechanical, fragile and often more aspiration than product.",
+    "why": "Doors are where the elevator meets the building. Automating them was a prerequisite for unattended lifts and remains one of the richest patent territories.",
+    "sourceUrl": "https://patents.google.com/patent/US258827A/en",
+    "drawingAlt": "Patent drawing of an automatic elevator gate and its sliding mechanism.",
+    "extraSources": [
+      {
+        "label": "Elevator World — A History of Elevator Doors",
+        "url": "https://elevatorworld.com/article/a-history-of-elevator-doors"
+      }
+    ]
+  },
+  {
+    "id": "miles-1887",
+    "patentId": "US371207A",
+    "number": "US 371,207",
+    "date": "1887-10-11",
+    "title": "Elevator",
+    "inventor": "Alexander Miles",
+    "assignee": "—",
+    "theme": "doors",
+    "chapter": 1,
+    "story": "Alexander Miles of Duluth patented a mechanism that automatically closed shaft openings above and below the car, and opened or closed the car doors when set by an operator to engage at a desired floor.",
+    "why": "Unclosed shafts and doors were a persistent hazard. Miles's system used the car's movement to work the shaft openings and doors — an early attempt to make the lift's most dangerous edges safer.",
+    "sourceUrl": "https://patents.google.com/patent/US371207A/en",
+    "drawingAlt": "Patent drawing of Alexander Miles's elevator door and shaft-closing mechanism.",
+    "extraSources": [
+      {
+        "label": "ThoughtCo — History of the Elevator",
+        "url": "https://www.thoughtco.com/history-of-the-elevator-1991600"
+      }
+    ]
+  },
+  {
+    "id": "ongley-1889",
+    "patentId": "US410184A",
+    "number": "US 410,184",
+    "date": "1889-09-03",
+    "title": "Electrically-controlled elevator",
+    "inventor": "Charles E. Ongley",
+    "assignee": "Hydraulic Elevator Company, of Illinois",
+    "theme": "control",
+    "chapter": 1,
+    "story": "Push buttons replaced the shipper rope on a hydraulic elevator. Ongley's patent was assigned to the Hydraulic Elevator Company of Illinois, an elevator company based in Chicago.",
+    "why": "The operator's hand began to leave the machine. Push-button control opened the path to automatic and, eventually, algorithmic dispatch.",
+    "sourceUrl": "https://patents.google.com/patent/US410184A/en",
+    "drawingAlt": "Patent drawing of an electrically controlled elevator, showing push-button circuits and hydraulic valve gear.",
+    "extraSources": [
+      {
+        "label": "Elevator World — The History of Operatorless Elevators: Push Button Control 1886–1895",
+        "url": "https://elevatorworld.com/article/the-history-of-operatorless-elevators-push-button-control-1886-1895"
+      }
+    ]
+  },
+  {
+    "id": "hunt-1896",
+    "patentId": "US564884A",
+    "number": "US 564,884",
+    "date": "1896-07-28",
+    "title": "Locking mechanism for elevators",
+    "inventor": "Albert Cameron Hunt",
+    "assignee": "Joel W. Stearns, Denver, Colo.",
+    "theme": "doors",
+    "chapter": 1,
+    "story": "Hunt's automatic lock connected elevator doors with the controlling mechanism — an early attempt to make door security automatic rather than dependent on the operator.",
+    "why": "Interlocks are one of the least glamorous and most consequential safety inventions in the industry: they enforce the rule that a lift must not move unless its doors are secure.",
+    "sourceUrl": "https://patents.google.com/patent/US564884A/en",
+    "drawingAlt": "Patent drawing of Hunt's automatic locking mechanism for elevator doors and controls.",
+    "extraSources": []
+  },
+  {
+    "id": "merrill-1897",
+    "patentId": "US595326A",
+    "number": "US 595,326",
+    "date": "1897-12-14",
+    "title": "Automatic control device for elevators",
+    "inventor": "Edwin O. Merrill and Bartholomew J. Foley",
+    "assignee": "—",
+    "theme": "control",
+    "chapter": 1,
+    "story": "An automatic control device from two Pittsburgh inventors, part of the late-1890s wave of patents trying to make stops, starts and door operation happen without an operator.",
+    "why": "By the century's end, inventors were no longer only making elevators safer — they were making them think.",
+    "sourceUrl": "https://patents.google.com/patent/US595326A/en",
+    "drawingAlt": "Patent drawing of an automatic control device for elevators.",
+    "extraSources": []
+  },
+  {
+    "id": "ficheux-pavoz-1983",
+    "patentId": "US4402386A",
+    "number": "US 4,402,386",
+    "date": "1983-09-06",
+    "title": "Self-powered elevator using a linear electric motor as counterweight",
+    "inventor": "Rene Ficheux and Marcel Pavoz",
+    "assignee": "Otis Elevator Company",
+    "theme": "drive",
+    "chapter": 2,
+    "story": "Otis engineers put a linear electric motor in the counterweight, sketching a self-propelled elevator that could work without a conventional machine room.",
+    "why": "The linear motor idea was early and commercially limited, but it asked a question that still drives the industry: does a lift need a rope, a machine room — or even a single car per shaft?",
+    "sourceUrl": "https://patents.google.com/patent/US4402386A/en",
+    "drawingAlt": "Patent drawing of a self-powered elevator with a linear electric motor in the counterweight.",
+    "extraSources": [
+      {
+        "label": "Elevator World — Early Machine-Room-Less Elevators",
+        "url": "https://elevatorworld.com/article/early-machine-room-less-elevators"
+      }
+    ]
+  },
+  {
+    "id": "schindler-destination-1991",
+    "patentId": "US4991694A",
+    "number": "US 4,991,694",
+    "date": "1991-02-12",
+    "title": "Group control for elevators with immediate allocation of destination calls",
+    "inventor": "Paul Friedli",
+    "assignee": "Inventio AG (Schindler group)",
+    "theme": "control",
+    "chapter": 3,
+    "story": "Paul Friedli's patent for Inventio, the Schindler group's research company, assigns a car as soon as a destination is entered instead of serving separate up and down hall calls.",
+    "why": "Destination dispatch turned the elevator group into a matching problem. The patent is an early landmark of the logic that now underpins high-rise traffic management.",
+    "sourceUrl": "https://patents.google.com/patent/US4991694A/en",
+    "drawingAlt": "Patent drawing of an elevator group control with immediate destination-call allocation.",
+    "extraSources": []
+  },
+  {
+    "id": "otis-ai-dispatch-1991",
+    "patentId": "US5024295A",
+    "number": "US 5,024,295",
+    "date": "1991-06-18",
+    "title": "Relative system response elevator dispatcher system using artificial intelligence to vary bonuses and penalties",
+    "inventor": "Kandasamy Thangavelu",
+    "assignee": "Otis Elevator Company",
+    "theme": "control",
+    "chapter": 3,
+    "story": "Otis's dispatcher varies bonuses and penalties to rank cars by relative response, borrowing the language of artificial intelligence to tune assignment in real time.",
+    "why": "The same year as Friedli's destination patent, it shows control software becoming the place where elevator companies competed.",
+    "sourceUrl": "https://patents.google.com/patent/US5024295A/en",
+    "drawingAlt": "Patent drawing of an elevator dispatcher system using relative system response.",
+    "extraSources": []
+  },
+  {
+    "id": "otis-rope-climbing-1999",
+    "patentId": "US5931265A",
+    "number": "US 5,931,265",
+    "date": "1999-08-03",
+    "title": "Rope climbing elevator",
+    "inventor": "Richard L. Hollowell and Samuel C. Wan",
+    "assignee": "Otis Elevator Company",
+    "theme": "drive",
+    "chapter": 3,
+    "story": "Prime movers and drive sheaves ride on the car and climb stationary ropes, rather than a fixed machine pulling the car from above.",
+    "why": "It is an early expression of the self-climbing idea that later matures in construction hoists and machine-room-free architectures.",
+    "sourceUrl": "https://patents.google.com/patent/US5931265A/en",
+    "drawingAlt": "Patent drawing of a rope-climbing elevator with drive sheaves mounted on the car.",
+    "extraSources": []
+  },
+  {
+    "id": "toshiba-mrl-2007",
+    "patentId": "US7293631B2",
+    "number": "US 7,293,631",
+    "date": "2007-11-13",
+    "title": "Machine room-less elevator",
+    "inventor": "Takashi Ishii, Hiroshi Sano and Kan Kawasaki",
+    "assignee": "Toshiba Elevator Co., Ltd.",
+    "theme": "drive",
+    "chapter": 3,
+    "story": "Toshiba Elevator's machine-room-less design packages the drive into the hoistway envelope, so the building no longer needs a rooftop plant room.",
+    "why": "MRL became the default for mid-rise projects and a powerful retrofit option; the patent shows the architecture reaching industrial maturity.",
+    "sourceUrl": "https://patents.google.com/patent/US7293631B2/en",
+    "drawingAlt": "Patent drawing of a machine-room-less elevator arrangement.",
+    "extraSources": []
+  },
+  {
+    "id": "otis-brake-monitor-2008",
+    "patentId": "US7350883B2",
+    "number": "US 7,350,883",
+    "date": "2008-04-01",
+    "title": "Detecting elevator brake and other dragging by monitoring motor current",
+    "inventor": "James L. Hubbard, Armando Servia-Reymundo and Michael Mann",
+    "assignee": "Otis Elevator Company",
+    "theme": "safety",
+    "chapter": 3,
+    "story": "The drive's own motor current becomes a sensor: patterns in current reveal brake drag and other faults before they turn into breakdowns.",
+    "why": "Maintenance begins to shift from a calendar of visits to continuous condition monitoring — software listening to the machine.",
+    "sourceUrl": "https://patents.google.com/patent/US7350883B2/en",
+    "drawingAlt": "Patent drawing illustrating motor-current monitoring for elevator brake drag detection.",
+    "extraSources": []
+  },
+  {
+    "id": "tk-multicar-2014",
+    "patentId": "US8733507B2",
+    "number": "US 8,733,507",
+    "date": "2014-05-27",
+    "title": "Multicar zoned elevator system",
+    "inventor": "Rory S. Smith, Randolph W. Huff, Richard D. Peters, Bruce Powell and Gerhard Thumm",
+    "assignee": "ThyssenKrupp Elevator Corporation",
+    "theme": "control",
+    "chapter": 4,
+    "story": "Two independently operable cars share one shaft, working in separate zones above and below ground level.",
+    "why": "Multi-car systems promise more shaft throughput without more shafts, but their value depends entirely on safe, clever coordination.",
+    "sourceUrl": "https://patents.google.com/patent/US8733507B2/en",
+    "drawingAlt": "Patent drawing of a multicar zoned elevator system with two cars in one shaft.",
+    "extraSources": []
+  },
+  {
+    "id": "otis-ropeless-2018",
+    "patentId": "US9884744B2",
+    "number": "US 9,884,744",
+    "date": "2018-02-06",
+    "title": "Ropeless high-rise elevator installation approach",
+    "inventor": "Tadeusz Witczak, Martin J. Hardesty and Zbigniew Piech",
+    "assignee": "Otis Elevator Company",
+    "theme": "types",
+    "chapter": 4,
+    "story": "A construction method for a rope-free high-rise elevator: stationary and moving parts of a linear permanent-magnet motor are installed in the hoistway and on the car.",
+    "why": "More than 150 years after Otis's rope-brake patent, inventors are still rethinking the rope itself — and how such a building gets built.",
+    "sourceUrl": "https://patents.google.com/patent/US9884744B2/en",
+    "drawingAlt": "Patent drawing of a ropeless elevator installation using a linear permanent-magnet motor.",
+    "extraSources": []
+  },
+  {
+    "id": "inventio-predictive-2021",
+    "patentId": "US10934132B2",
+    "number": "US 10,934,132",
+    "date": "2021-03-02",
+    "title": "Lift system with predictive call production",
+    "inventor": "Florian Troesch and Paul Friedli",
+    "assignee": "Inventio AG (Schindler group)",
+    "theme": "control",
+    "chapter": 5,
+    "story": "When a passenger's phone connects to a sensor and the connection matches a stored usage pattern, the system automatically produces a destination call before the passenger presses anything.",
+    "why": "Dispatch moves from reacting to buttons to anticipating people — Paul Friedli, named on the 1991 destination patent, is still shaping the field three decades later.",
+    "sourceUrl": "https://patents.google.com/patent/US10934132B2/en",
+    "drawingAlt": "Patent drawing of a lift system that produces destination calls from detected behaviour patterns.",
+    "extraSources": []
+  },
+  {
+    "id": "otis-ml-support-2022",
+    "patentId": "US11472663B2",
+    "number": "US 11,472,663",
+    "date": "2022-10-18",
+    "title": "Automatic software upgrade assistant for remote elevator monitoring experts using machine learning",
+    "inventor": "Appalaraju Marpu, Naveen Kumar Yeddi, Gopala Rao Vulli and Veeranjaneyulu Manyam",
+    "assignee": "Otis Elevator Company",
+    "theme": "control",
+    "chapter": 5,
+    "story": "A machine-learning assistant checks a controller's installed software, predicts how long an upgrade will take, and supports remote monitoring experts who look after connected elevator fleets.",
+    "why": "The elevator is now a software endpoint. Upgrades, compatibility and fleet monitoring have entered the patent record alongside brakes and doors.",
+    "sourceUrl": "https://patents.google.com/patent/US11472663B2/en",
+    "drawingAlt": "Patent drawing of a remote elevator monitoring and software upgrade assistant system.",
+    "extraSources": []
+  },
+  {
+    "id": "otis-autonomous-mover-2023",
+    "patentId": "US11584621B2",
+    "number": "US 11,584,621",
+    "date": "2023-02-21",
+    "title": "Autonomous elevator car movers and traction surfaces therefor, configured with traction increasing and guidance enhancing implements",
+    "inventor": "Kiron Bhaskar, Sam Thieu Wong and Brad Guilani",
+    "assignee": "Otis Elevator Company",
+    "theme": "drive",
+    "chapter": 5,
+    "story": "A ropeless elevator system gives the car a self-driving mover that travels along a dedicated track in its hoistway lane, using high-traction tyres and guidance features.",
+    "why": "After traction ropes and machine rooms, the next thing to be re-engineered is the car's own locomotion — the mechanical core of the industry is still being contested.",
+    "sourceUrl": "https://patents.google.com/patent/US11584621B2/en",
+    "drawingAlt": "Patent drawing of an autonomous elevator car mover on a hoistway track.",
+    "extraSources": []
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "lift-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An open-data portrait of elevator invention, from Otis's 1861 safety brake to the modern software-defined lift.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "preview": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "data:download": "node scripts/download-data.mjs",
+    "data:build": "node scripts/build-data.mjs",
+    "assets:fetch": "node scripts/fetch-patents.mjs",
+    "og:build": "node scripts/build-og.mjs",
+    "build": "node scripts/build-data.mjs && node scripts/build-og.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "sharp": "^0.35.6",
+    "wrangler": "4.173.1"
+  }
+}

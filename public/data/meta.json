@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T18:44:28.460Z",
+  "project": {
+    "name": "Lift Atlas",
+    "shortName": "Lift Atlas",
+    "tagline": "165 years of elevator invention, counted and drawn from open patent data."
+  },
+  "dataset": {
+    "snapshot": "2024-12-31",
+    "sourceName": "USPTO PatentsView final metadata release (data through 2024-12-31)",
+    "sourceDoi": "10.5281/zenodo.15783125",
+    "sourceUrl": "https://zenodo.org/records/15783125",
+    "sourceLicense": "Public domain / U.S. Government work; Zenodo record distributes USPTO PatentsView metadata",
+    "analysisLicense": "CC BY 4.0 for the Atlas aggregates and charts",
+    "universe": "US granted patents with at least one current CPC subgroup in B66B 1/00–19/00 (elevators), excluding escalator and moving-walkway groups (B66B 21/00–31/00).",
+    "classification": "Current CPC classifications from the PatentsView 2024-12-31 final release.",
+    "timeAxis": "Patent grant year (patent_date), 1976–2024.",
+    "countingUnit": "A granted patent, counted once in its first-listed elevator CPC subgroup's theme.",
+    "themes": "Primary theme = theme of the first-listed elevator CPC subgroup (lowest CPC sequence) on the patent.",
+    "companyNote": "Company counts include patents assigned to the named organisation as any assignee. Selected major groups are mapped to parent brands (Otis, Schindler incl. Inventio AG, KONE, TK Elevator incl. thyssenkrupp, Mitsubishi Electric, Hitachi, Toshiba, Fujitec, Hyundai Elevator); all other organisations appear as named in the disambiguated source.",
+    "coverageNote": "The statistical series covers US grants from 1976 onward. Landmark patents before 1976 are curated separately from public patent records and are not part of the statistical totals.",
+    "knownLimits": [
+      "CPC classification is assigned after grant and is not perfect; a patent can span several themes and is counted in one primary theme here.",
+      "The dataset reflects US granted patents only; applications, non-US filings and pre-1976 US grants are not counted in the statistical series.",
+      "Assignee country reflects the first assignee's disambiguated location, not where the invention was made.",
+      "Recent grant years under-represent applications still in prosecution."
+    ]
+  },
+  "totals": {
+    "patents": 7548,
+    "firstYear": 1976,
+    "lastYear": 2024,
+    "themes": {
+      "control": 2512,
+      "safety": 1484,
+      "doors": 709,
+      "drive": 2029,
+      "types": 814
+    },
+    "organizations": 811,
+    "countriesSeen": 38,
+    "landmarks": 18,
+    "earliestLandmark": 1861
+  },
+  "landmarkRange": {
+    "first": 1861,
+    "last": 2023
+  },
+  "themes": [
+    {
+      "key": "control",
+      "label": "Control & signalling",
+      "short": "Control",
+      "color": "#2457C5",
+      "description": "Call registration, dispatch, group control, motion logic and signalling — the elevator's brain and nervous system.",
+      "groups": [
+        "1",
+        "3",
+        "2201"
+      ]
+    },
+    {
+      "key": "safety",
+      "label": "Safety & braking",
+      "short": "Safety",
+      "color": "#E4572E",
+      "description": "Overspeed governors, brakes, buffers, door interlocks, rescue and monitoring devices — everything that stops a bad day.",
+      "groups": [
+        "5"
+      ]
+    },
+    {
+      "key": "doors",
+      "label": "Doors & gates",
+      "short": "Doors",
+      "color": "#B98A1E",
+      "description": "Car doors, landing doors, gates, operators and door-control logic: the interface between car and building.",
+      "groups": [
+        "13"
+      ]
+    },
+    {
+      "key": "drive",
+      "label": "Drive, ropes & hoistway",
+      "short": "Drive & hoistway",
+      "color": "#2A7A6B",
+      "description": "Traction machines, ropes, sheaves, guides, car frames, counterweights, buffers and hoistway equipment.",
+      "groups": [
+        "7",
+        "11",
+        "15",
+        "17",
+        "19"
+      ]
+    },
+    {
+      "key": "types",
+      "label": "Lift types & layouts",
+      "short": "Types",
+      "color": "#7A4A8C",
+      "description": "Different kinds of lifts and arrangements: hydraulic, inclined, double-deck, multi-car, modernisation and special layouts.",
+      "groups": [
+        "9",
+        "20",
+        "2009"
+      ]
+    }
+  ]
+}
