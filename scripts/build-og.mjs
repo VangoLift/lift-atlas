@@ -35,8 +35,11 @@ const html = `<!doctype html>
   .frame { position: absolute; inset: 26px; border: 1.5px solid rgba(23,21,18,.4); }
   .inner { position: absolute; inset: 40px 42px 34px; display: flex; gap: 28px; }
   .copy { width: 705px; display: flex; flex-direction: column; }
+  .brand-row { display: flex; align-items: center; gap: 16px; }
+  .brand-row img { display: block; height: 27px; width: auto; }
   .eyebrow { font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 2.6px; text-transform: uppercase; color: #3f3a32; }
   .eyebrow b { color: #e4572e; font-weight: 500; }
+  .brand-rule { width: 1px; height: 22px; background: rgba(23,21,18,.3); }
   h1 { margin-top: 16px; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 88px; line-height: .9; letter-spacing: -3.2px; }
   h1 em { color: #e4572e; font-style: italic; font-weight: 500; }
   .lead { margin-top: 22px; font-size: 22px; line-height: 1.42; color: #3f3a32; max-width: 610px; }
@@ -62,7 +65,11 @@ const html = `<!doctype html>
   <div class="frame"></div>
   <div class="inner">
     <div class="copy">
-      <p class="eyebrow">Lift Atlas <b>·</b> An open-data portrait</p>
+      <div class="brand-row">
+        <img src="${dataUrl("public/brand/vangolift-logo.svg")}" alt="VangoLift" width="558" height="100" />
+        <span class="brand-rule" aria-hidden="true"></span>
+        <p class="eyebrow">Lift Atlas <b>·</b> An open-data portrait</p>
+      </div>
       <h1>165 years of<br /><em>elevator</em> patents.</h1>
       <p class="lead"><b>${fmt.format(meta.totals.patents)} US elevator patents</b> granted 1976–2024, five technology themes, and <b>${meta.totals.landmarks} landmark inventions</b> from Otis's 1861 safety brake to machine-learning dispatchers.</p>
       <div class="stats">

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 558 100" width="558" height="100" role="img" aria-label="VangoLift">
+<path fill="#0A1C2B" d="M0 18H27L48 66 62 34H89L61 94H35Z"/>
+<path fill="#EA5725" d="M74 7H100L91 27H65Z"/>
+<g transform="translate(119 28) scale(0.74)">
+<g fill="#0A1C2B" fill-rule="evenodd" transform="skewX(-9)">
+<path transform="translate(0 0)" d="M0 0H19L37 50 55 0H74L47 68H27Z"/>
+<path transform="translate(65 0)" d="M0 68L27 0H48L75 68H56L51 55H23L18 68ZM28 41H46L37 16Z"/>
+<path transform="translate(145 0)" d="M0 68V0H18L48 40V0H65V68H48L17 27V68Z"/>
+<path transform="translate(221 0)" d="M16 0H51L65 14V22H47V18L43 14H22L18 18V50L22 54H47V41H33V28H65V68H16L0 52V16Z"/>
+<path transform="translate(297 0)" d="M16 0H52L68 16V52L52 68H16L0 52V16ZM23 15L18 20V48L23 53H45L50 48V20L45 15Z"/>
+<path transform="translate(376 0)" d="M0 0H18V53H55V68H0Z"/>
+<path transform="translate(440 0)" d="M0 0H18V68H0Z"/>
+<path transform="translate(470 0)" d="M0 0H56V15H18V28H51V43H18V68H0Z"/>
+<path transform="translate(531 0)" d="M0 0H62V15H40V68H22V15H0Z"/>
+</g>
+</g>
+</svg>

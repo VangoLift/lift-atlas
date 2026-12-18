@@ -76,7 +76,7 @@ function topOf(entries, selector = (x) => x) {
 
 /* ── shared layout ──────────────────────────────────────────────────────── */
 
-const brandMark = `<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 7v18M11.5 11.5 16 7l4.5 4.5M11.5 20.5 16 25l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const brandMark = `<img class="brand-mark" src="/brand/vangolift-mark.svg" alt="" width="28" height="28">`;
 
 function header(active) {
   const nav = [
@@ -204,6 +204,7 @@ function pageHtml({
     <meta name="twitter:description" content="${esc(description)}" />
     <meta name="twitter:image" content="${BASE}/og/cover.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-icon.png" sizes="180x180" />
     <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fraunces-600.woff2" crossorigin />
     <link rel="stylesheet" href="/assets/fonts/fonts.css" />
     <link rel="stylesheet" href="/styles.css" />

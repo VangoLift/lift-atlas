@@ -361,9 +361,10 @@ ul {
 }
 
 .brand-mark {
-  width: 26px;
-  height: 26px;
-  color: var(--ink);
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .brand-text {
